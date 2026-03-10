@@ -1,6 +1,11 @@
 public class Hello {
 
     public static void main(String[] args) {
-        System.err.println("Hello World");
+        helloWorld();
+        Alemon.alemon();
+    }
+
+    public static void helloWorld() {
+        System.out.println("Hello World");
     }
 }
